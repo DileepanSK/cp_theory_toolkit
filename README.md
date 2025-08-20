@@ -12,7 +12,7 @@ Welcome to my personal repository of Competitive Programming insights, theoretic
 I'm an undergraduate CS student with a deep curiosity for the mathematical side of computation. This repo helps me track my learning and also serves as a reference during contests and deep dives.
 
 ## 📎 Resume
-[Click here to view my resume](<>)
+[Click here to view my resume](<https://drive.google.com/file/d/1VyLRcrbzoepdaXxqgyRAe4jCTCwBQeJb/view?usp=drive_link>)
 
 ## 📫 Reach me
 If you're working on anything related to TCS, formal methods, or just enjoy nerdy algorithm discussions — feel free to connect.
